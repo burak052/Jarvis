@@ -1,0 +1,4 @@
+alarm_saati: 2.57
+alarm_gunu: 
+alarm_ayi: 
+tekrar: evet

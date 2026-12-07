@@ -1,0 +1,28 @@
+ SON YAPILAN DEĞİŞİKLİKLER
+ - hava durumu türkçe yapıldı
+ - hatırlatıcı ve alarm düzeltildi
+ - hizmetinden memnun kaldım eklendi
+ - değişiklik kaydedici eklendi
+ - arayüz eklendi
+ - jarvis değiştirme eklendi
+ - uyku modu eklendi
+ - shut down eklendi
+ - arayüzde ve interface.py de jarvis ve fıraydey olarak değiştirildi
+ - jarvise email açıldı
+ - jarvis için welcome back home ve alarm mp3 eklendi
+ - friday title değiştirme eklendi
+ - gif değiştirme eklendi
+ - arayüz tam ekran yapıldı
+ - edit ve tadashi arayüze eklendi
+ - arayüz tamamen değişti
+ - adın ne komutu güncellendi
+ - arayüzdeki butonlar güncellendi
+ - bazı komutlar pcusing ve chatting dosyasına fonksiyon olarak eklendi
+ - alarm güncellendi
+ - password oluşturmada kopyalama özelliği eklendi
+ - buton ve animasyon bağlantıları eklendi
+ - bütün arayüzler güncellendi
+ - yeşil dinleme ışığı eklendi
+ - bilgisayarı kapatma komutu eklendi
+ - ses modları eklendi
+ - ses komutları eklendi
